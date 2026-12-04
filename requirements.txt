@@ -1,0 +1,6 @@
+nflreadpy
+psycopg2-binary
+python-dotenv
+pandas
+pyarrow
+matplotlib
